@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:gravity="center"
+    android:padding="24dp" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView android:text="ZEUS" android:textSize="34sp" android:textStyle="bold"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/status" android:text="Tu asistente personal"
+        android:textSize="18sp" android:gravity="center" android:padding="20dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <Button android:id="@+id/listenButton" android:text="Hablar con ZEUS"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <Button android:id="@+id/testAlarmButton" android:text="Probar alarma en 1 minuto"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>
