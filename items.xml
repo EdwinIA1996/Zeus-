@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<items xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/savegame_items.xsd">
+
+    <!-- BALAS HIERBA -->
+    <item className="Bale" filename="data/mods/FS26_BalesPack/grassBale.xml" position="-148 104.5 25" rotation="0 0 0" fillType="GRASS_WINDROW" fillLevel="4000"/>
+    <item className="Bale" filename="data/mods/FS26_BalesPack/grassBale.xml" position="-151 104.5 25" rotation="0 0 0" fillType="GRASS_WINDROW" fillLevel="4000"/>
+    <item className="Bale" filename="data/mods/FS26_BalesPack/grassBale.xml" position="-154 104.5 25" rotation="0 0 0" fillType="GRASS_WINDROW" fillLevel="4000"/>
+
+    <!-- BALAS HENO -->
+    <item className="Bale" filename="data/mods/FS26_BalesPack/hayBale.xml" position="-148 104.5 28" rotation="0 0 0" fillType="DRYGRASS_WINDROW" fillLevel="4000"/>
+    <item className="Bale" filename="data/mods/FS26_BalesPack/hayBale.xml" position="-151 104.5 28" rotation="0 0 0" fillType="DRYGRASS_WINDROW" fillLevel="4000"/>
+    <item className="Bale" filename="data/mods/FS26_BalesPack/hayBale.xml" position="-154 104.5 28" rotation="0 0 0" fillType="DRYGRASS_WINDROW" fillLevel="4000"/>
+
+    <!-- BALAS PAJA -->
+    <item className="Bale" filename="data/mods/FS26_BalesPack/strawBale.xml" position="-148 104.5 31" rotation="0 0 0" fillType="STRAW" fillLevel="4000"/>
+    <item className="Bale" filename="data/mods/FS26_BalesPack/strawBale.xml" position="-151 104.5 31" rotation="0 0 0" fillType="STRAW" fillLevel="4000"/>
+    <item className="Bale" filename="data/mods/FS26_BalesPack/strawBale.xml" position="-154 104.5 31" rotation="0 0 0" fillType="STRAW" fillLevel="4000"/>
+
+</items>
